@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "carl-external",
+  "owner": {
+    "name": "carl"
+  },
+  "metadata": {
+    "description": "carl이 통제하는 외부 스킬 단일 진입점 (multi-rail, no lock-in)",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "matt-pocock-skills",
+      "description": "Matt Pocock engineering/productivity skills — grill-me, grilling, grill-with-docs, domain-modeling, tdd, codebase-design 등",
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      }
+    }
+  ]
+}
